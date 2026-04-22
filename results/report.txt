@@ -1,0 +1,486 @@
+2026-04-19 12:30:28,676 - INFO - 
+--- STARTING DAY/NIGHT CONVERSIONS ---
+2026-04-19 12:30:28,676 - ERROR - ❌ File not found: input_1.mp4
+2026-04-19 12:30:28,676 - ERROR - ❌ File not found: input_2.mp4
+2026-04-19 12:30:28,677 - ERROR - ❌ File not found: input_3.mp4
+2026-04-19 12:30:28,677 - ERROR - ❌ File not found: input_4.mp4
+2026-04-19 12:30:28,677 - ERROR - ❌ File not found: input_5.mp4
+2026-04-19 12:30:28,677 - ERROR - ❌ File not found: input_6.mp4
+2026-04-19 12:30:28,677 - INFO - 
+✅ All videos processed! Verifying outputs...
+2026-04-19 12:49:34,736 - INFO - 
+--- STARTING DAY/NIGHT CONVERSIONS ---
+2026-04-19 12:49:34,736 - INFO - Processing output_1.mp4...
+2026-04-19 12:49:34,737 - INFO - Creating DAY version: input_day_1.mp4
+2026-04-19 12:49:39,143 - INFO - Creating NIGHT version: input_night_1.mp4
+2026-04-19 12:49:44,093 - INFO - Processing output_2.mp4...
+2026-04-19 12:49:44,093 - INFO - Creating DAY version: input_day_2.mp4
+2026-04-19 12:49:46,925 - INFO - Creating NIGHT version: input_night_2.mp4
+2026-04-19 12:49:52,847 - INFO - Processing output_3.mp4...
+2026-04-19 12:49:52,847 - INFO - Creating DAY version: input_day_3.mp4
+2026-04-19 12:49:58,227 - INFO - Creating NIGHT version: input_night_3.mp4
+2026-04-19 12:50:05,416 - INFO - Processing output_4.mp4...
+2026-04-19 12:50:05,416 - INFO - Creating DAY version: input_day_4.mp4
+2026-04-19 12:50:10,644 - INFO - Creating NIGHT version: input_night_4.mp4
+2026-04-19 12:50:17,843 - INFO - Processing output_5.mp4...
+2026-04-19 12:50:17,843 - INFO - Creating DAY version: input_day_5.mp4
+2026-04-19 12:50:23,156 - INFO - Creating NIGHT version: input_night_5.mp4
+2026-04-19 12:50:29,936 - INFO - Processing output_6.mp4...
+2026-04-19 12:50:29,936 - INFO - Creating DAY version: input_day_6.mp4
+2026-04-19 12:50:35,438 - INFO - Creating NIGHT version: input_night_6.mp4
+2026-04-19 12:50:43,079 - INFO - 
+✅ All videos processed! Verifying outputs...
+2026-04-19 12:50:43,080 - INFO - Confirmed output created: input_day_1.mp4
+2026-04-19 12:50:43,080 - INFO - Confirmed output created: input_night_1.mp4
+2026-04-19 12:50:43,080 - INFO - Confirmed output created: input_day_2.mp4
+2026-04-19 12:50:43,080 - INFO - Confirmed output created: input_night_2.mp4
+2026-04-19 12:50:43,080 - INFO - Confirmed output created: input_day_3.mp4
+2026-04-19 12:50:43,081 - INFO - Confirmed output created: input_night_3.mp4
+2026-04-19 12:50:43,081 - INFO - Confirmed output created: input_day_4.mp4
+2026-04-19 12:50:43,081 - INFO - Confirmed output created: input_night_4.mp4
+2026-04-19 12:50:43,081 - INFO - Confirmed output created: input_day_5.mp4
+2026-04-19 12:50:43,081 - INFO - Confirmed output created: input_night_5.mp4
+2026-04-19 12:50:43,081 - INFO - Confirmed output created: input_day_6.mp4
+2026-04-19 12:50:43,082 - INFO - Confirmed output created: input_night_6.mp4
+2026-04-19 12:50:43,082 - INFO - ✅ Successfully confirmed ALL 12 output files were created!
+2026-04-19 13:54:26,844 - INFO - 
+--- STARTING ENCODER BENCHMARK ---
+2026-04-19 13:54:26,844 - INFO - 
+🎥 Processing: input_day_1.mp4
+2026-04-19 13:54:26,845 - INFO - ➡ Encoding with h264...
+2026-04-19 13:54:30,307 - INFO - ✅ h264 done | Output: encoded_outputs/input_day_1_h264.mp4 | Size: 4.26 MB | Time: 3.46s
+2026-04-19 13:54:30,307 - INFO - ➡ Encoding with h265...
+2026-04-19 13:54:37,121 - INFO - ✅ h265 done | Output: encoded_outputs/input_day_1_h265.mp4 | Size: 2.15 MB | Time: 6.81s
+2026-04-19 13:54:37,121 - INFO - ➡ Encoding with vp9...
+2026-04-19 13:55:12,875 - INFO - ✅ vp9 done | Output: encoded_outputs/input_day_1_vp9.mp4 | Size: 4.68 MB | Time: 35.75s
+2026-04-19 13:55:12,875 - INFO - ➡ Encoding with av1...
+2026-04-19 14:36:49,047 - INFO - 
+--- RESUMED PROCESS ---
+2026-04-19 14:36:49,048 - INFO - 
+🎥 Processing: input_day_1.mp4
+2026-04-19 14:36:49,048 - INFO - ⏭️ Skipped: h264 for input_day_1.mp4 (already exists)
+2026-04-19 14:36:49,048 - INFO - ⏭️ Skipped: h265 for input_day_1.mp4 (already exists)
+2026-04-19 14:36:49,048 - INFO - ⏭️ Skipped: vp9 for input_day_1.mp4 (already exists)
+2026-04-19 14:36:49,048 - INFO - ⏭️ Skipped: av1 for input_day_1.mp4 (already exists)
+2026-04-19 14:36:49,048 - INFO - ➡ Encoding with svt_av1...
+2026-04-19 14:36:56,089 - INFO - ✅ svt_av1 done | Output: encoded_outputs/input_day_1_svt_av1.mp4 | Size: 4.50 MB | Time: 7.04s
+2026-04-19 14:36:56,090 - INFO - 
+🎥 Processing: input_night_1.mp4
+2026-04-19 14:36:56,090 - INFO - ➡ Encoding with h264...
+2026-04-19 14:37:01,469 - INFO - ✅ h264 done | Output: encoded_outputs/input_night_1_h264.mp4 | Size: 2.72 MB | Time: 5.38s
+2026-04-19 14:37:01,469 - INFO - ➡ Encoding with h265...
+2026-04-19 14:37:13,266 - INFO - ✅ h265 done | Output: encoded_outputs/input_night_1_h265.mp4 | Size: 1.29 MB | Time: 11.80s
+2026-04-19 14:37:13,266 - INFO - ➡ Encoding with vp9...
+2026-04-19 14:37:56,158 - INFO - ✅ vp9 done | Output: encoded_outputs/input_night_1_vp9.mp4 | Size: 3.06 MB | Time: 42.89s
+2026-04-19 14:37:56,158 - INFO - ➡ Encoding with av1...
+2026-04-19 15:05:23,427 - INFO - 
+--- RESUMED PROCESS ---
+2026-04-19 15:05:23,428 - INFO - 
+🎥 Processing: input_day_1.mp4
+2026-04-19 15:05:23,929 - INFO - ⏭️ Skipped: h264 for input_day_1.mp4 (already exists and valid)
+2026-04-19 15:05:23,985 - INFO - ⏭️ Skipped: h265 for input_day_1.mp4 (already exists and valid)
+2026-04-19 15:05:24,063 - INFO - ⏭️ Skipped: vp9 for input_day_1.mp4 (already exists and valid)
+2026-04-19 15:05:24,118 - INFO - ➡ Encoding with av1...
+2026-04-19 15:50:49,218 - INFO - ✅ av1 done | Output: encoded_outputs/input_night_1_av1.mp4 | Size: 2.36 MB | Time: 4373.06s
+2026-04-19 15:50:49,220 - INFO - ➡ Encoding with svt_av1...
+2026-04-19 15:50:55,624 - INFO - ✅ svt_av1 done | Output: encoded_outputs/input_night_1_svt_av1.mp4 | Size: 2.45 MB | Time: 6.40s
+2026-04-19 15:50:55,624 - INFO - 
+🎥 Processing: input_day_2.mp4
+2026-04-19 15:50:55,624 - INFO - ➡ Encoding with h264...
+2026-04-19 15:51:00,438 - INFO - ✅ h264 done | Output: encoded_outputs/input_day_2_h264.mp4 | Size: 4.76 MB | Time: 4.81s
+2026-04-19 15:51:00,440 - INFO - ➡ Encoding with h265...
+2026-04-19 15:51:13,833 - INFO - ✅ h265 done | Output: encoded_outputs/input_day_2_h265.mp4 | Size: 2.57 MB | Time: 13.39s
+2026-04-19 15:51:13,834 - INFO - ➡ Encoding with vp9...
+2026-04-19 15:52:19,452 - INFO - ✅ vp9 done | Output: encoded_outputs/input_day_2_vp9.mp4 | Size: 5.89 MB | Time: 65.62s
+2026-04-19 15:52:19,453 - INFO - ➡ Encoding with av1...
+2026-04-19 15:56:54,821 - INFO - 
+--- RESUMED PROCESS ---
+2026-04-19 15:56:54,821 - INFO - 
+🎥 Processing: input_day_1.mp4
+2026-04-19 15:56:55,235 - INFO - ⏭️ Skipped: h264 for input_day_1.mp4 (already exists and valid)
+2026-04-19 15:56:55,280 - INFO - ⏭️ Skipped: h265 for input_day_1.mp4 (already exists and valid)
+2026-04-19 15:56:55,341 - INFO - ⏭️ Skipped: vp9 for input_day_1.mp4 (already exists and valid)
+2026-04-19 15:56:55,379 - INFO - ➡ Encoding with av1...
+2026-04-19 16:13:37,795 - MainProcess - INFO - 
+--- RESUMED PROCESS (OPTIMIZED & PARALLELIZED) ---
+2026-04-19 16:13:37,798 - MainProcess - INFO - 🚀 Using multiprocessing with 12 parallel capabilities...
+2026-04-19 16:13:38,510 - SpawnPoolWorker-12 - INFO - ➡ Encoding with svt_av1 for input_day_2.mp4...
+2026-04-19 16:13:38,872 - SpawnPoolWorker-2 - INFO - ➡ Encoding with h264 for input_night_2.mp4...
+2026-04-19 16:13:38,874 - SpawnPoolWorker-8 - INFO - ➡ Encoding with h265 for input_night_2.mp4...
+2026-04-19 16:13:38,877 - SpawnPoolWorker-4 - INFO - ➡ Encoding with av1 for input_night_2.mp4...
+2026-04-19 16:13:38,880 - SpawnPoolWorker-11 - INFO - ➡ Encoding with av1 for input_day_2.mp4...
+2026-04-19 16:13:38,883 - SpawnPoolWorker-10 - INFO - ➡ Encoding with svt_av1 for input_night_2.mp4...
+2026-04-19 16:13:38,887 - SpawnPoolWorker-9 - INFO - ➡ Encoding with h264 for input_day_3.mp4...
+2026-04-19 16:13:38,890 - SpawnPoolWorker-1 - INFO - ➡ Encoding with h265 for input_day_3.mp4...
+2026-04-19 16:13:39,313 - SpawnPoolWorker-7 - INFO - ➡ Encoding with av1 for input_day_3.mp4...
+2026-04-19 16:13:39,510 - SpawnPoolWorker-6 - INFO - ➡ Encoding with svt_av1 for input_day_3.mp4...
+2026-04-19 16:13:39,883 - SpawnPoolWorker-5 - INFO - ➡ Encoding with h264 for input_night_3.mp4...
+2026-04-19 16:13:40,277 - SpawnPoolWorker-3 - INFO - ➡ Encoding with av1 for input_day_1.mp4...
+2026-04-19 16:13:59,353 - SpawnPoolWorker-2 - INFO - ➡ Encoding with h265 for input_night_3.mp4...
+2026-04-19 16:13:59,986 - SpawnPoolWorker-9 - INFO - ➡ Encoding with av1 for input_night_3.mp4...
+2026-04-19 16:14:00,290 - SpawnPoolWorker-12 - INFO - ➡ Encoding with svt_av1 for input_night_3.mp4...
+2026-04-19 16:14:02,804 - SpawnPoolWorker-10 - INFO - ➡ Encoding with h264 for input_day_4.mp4...
+2026-04-19 16:14:21,292 - SpawnPoolWorker-5 - INFO - ➡ Encoding with h265 for input_day_4.mp4...
+2026-04-19 16:14:22,228 - SpawnPoolWorker-6 - INFO - ➡ Encoding with av1 for input_day_4.mp4...
+2026-04-19 16:14:22,326 - SpawnPoolWorker-10 - INFO - ➡ Encoding with svt_av1 for input_day_4.mp4...
+2026-04-19 16:14:23,976 - SpawnPoolWorker-12 - INFO - ➡ Encoding with h264 for input_night_4.mp4...
+2026-04-19 16:14:37,128 - SpawnPoolWorker-10 - INFO - ➡ Encoding with h265 for input_night_4.mp4...
+2026-04-19 16:14:37,159 - SpawnPoolWorker-12 - INFO - ➡ Encoding with av1 for input_night_4.mp4...
+2026-04-19 16:18:13,247 - SpawnPoolWorker-4 - INFO - ➡ Encoding with svt_av1 for input_night_4.mp4...
+2026-04-19 16:18:30,805 - SpawnPoolWorker-4 - INFO - ➡ Encoding with h264 for input_day_5.mp4...
+2026-04-19 16:18:35,471 - SpawnPoolWorker-11 - INFO - ➡ Encoding with h265 for input_day_5.mp4...
+2026-04-19 16:18:40,107 - SpawnPoolWorker-4 - INFO - ➡ Encoding with av1 for input_day_5.mp4...
+2026-04-19 16:20:19,500 - SpawnPoolWorker-3 - INFO - ➡ Encoding with svt_av1 for input_day_5.mp4...
+2026-04-19 16:20:28,891 - SpawnPoolWorker-3 - INFO - ➡ Encoding with h264 for input_night_5.mp4...
+2026-04-19 16:20:37,904 - SpawnPoolWorker-3 - INFO - ➡ Encoding with h265 for input_night_5.mp4...
+2026-04-19 16:22:28,979 - SpawnPoolWorker-7 - INFO - ➡ Encoding with av1 for input_night_5.mp4...
+2026-04-19 16:23:13,669 - SpawnPoolWorker-4 - INFO - ➡ Encoding with svt_av1 for input_night_5.mp4...
+2026-04-19 16:23:20,854 - SpawnPoolWorker-4 - INFO - ➡ Encoding with h264 for input_day_6.mp4...
+2026-04-19 16:23:27,143 - SpawnPoolWorker-4 - INFO - ➡ Encoding with h265 for input_day_6.mp4...
+2026-04-19 16:23:50,618 - SpawnPoolWorker-12 - INFO - ➡ Encoding with av1 for input_day_6.mp4...
+2026-04-19 16:25:31,041 - SpawnPoolWorker-9 - INFO - ➡ Encoding with svt_av1 for input_day_6.mp4...
+2026-04-19 16:25:38,200 - SpawnPoolWorker-9 - INFO - ➡ Encoding with h264 for input_night_6.mp4...
+2026-04-19 16:25:44,155 - SpawnPoolWorker-9 - INFO - ➡ Encoding with h265 for input_night_6.mp4...
+2026-04-19 16:26:04,652 - SpawnPoolWorker-6 - INFO - ➡ Encoding with av1 for input_night_6.mp4...
+2026-04-19 16:27:03,842 - SpawnPoolWorker-12 - INFO - ➡ Encoding with svt_av1 for input_night_6.mp4...
+2026-04-19 16:28:43,576 - MainProcess - INFO - ⏭️ Skipped: h264 for input_day_1.mp4 (already exists and valid)
+2026-04-19 16:28:43,576 - MainProcess - INFO - ⏭️ Skipped: h265 for input_day_1.mp4 (already exists and valid)
+2026-04-19 16:28:43,576 - MainProcess - INFO - ✅ av1 done | Output: encoded_outputs/input_day_1_av1.mp4 | Size: 3.05 MB | Time: 398.33s
+2026-04-19 16:28:43,576 - MainProcess - INFO - ⏭️ Skipped: svt_av1 for input_day_1.mp4 (already exists and valid)
+2026-04-19 16:28:43,576 - MainProcess - INFO - ⏭️ Skipped: h264 for input_night_1.mp4 (already exists and valid)
+2026-04-19 16:28:43,576 - MainProcess - INFO - ⏭️ Skipped: h265 for input_night_1.mp4 (already exists and valid)
+2026-04-19 16:28:43,576 - MainProcess - INFO - ⏭️ Skipped: av1 for input_night_1.mp4 (already exists and valid)
+2026-04-19 16:28:43,577 - MainProcess - INFO - ⏭️ Skipped: svt_av1 for input_night_1.mp4 (already exists and valid)
+2026-04-19 16:28:43,577 - MainProcess - INFO - ⏭️ Skipped: h264 for input_day_2.mp4 (already exists and valid)
+2026-04-19 16:28:43,577 - MainProcess - INFO - ⏭️ Skipped: h265 for input_day_2.mp4 (already exists and valid)
+2026-04-19 16:28:43,577 - MainProcess - INFO - ✅ av1 done | Output: encoded_outputs/input_day_2_av1.mp4 | Size: 4.12 MB | Time: 296.29s
+2026-04-19 16:28:43,577 - MainProcess - INFO - ✅ svt_av1 done | Output: encoded_outputs/input_day_2_svt_av1.mp4 | Size: 6.19 MB | Time: 12.23s
+2026-04-19 16:28:43,577 - MainProcess - INFO - ✅ h264 done | Output: encoded_outputs/input_night_2_h264.mp4 | Size: 2.69 MB | Time: 8.09s
+2026-04-19 16:28:43,577 - MainProcess - INFO - ✅ h265 done | Output: encoded_outputs/input_night_2_h265.mp4 | Size: 1.50 MB | Time: 891.88s
+2026-04-19 16:28:43,577 - MainProcess - INFO - ✅ av1 done | Output: encoded_outputs/input_night_2_av1.mp4 | Size: 2.58 MB | Time: 272.74s
+2026-04-19 16:28:43,577 - MainProcess - INFO - ✅ svt_av1 done | Output: encoded_outputs/input_night_2_svt_av1.mp4 | Size: 3.21 MB | Time: 21.72s
+2026-04-19 16:28:43,578 - MainProcess - INFO - ✅ h264 done | Output: encoded_outputs/input_day_3_h264.mp4 | Size: 4.46 MB | Time: 20.29s
+2026-04-19 16:28:43,578 - MainProcess - INFO - ✅ h265 done | Output: encoded_outputs/input_day_3_h265.mp4 | Size: 2.59 MB | Time: 885.30s
+2026-04-19 16:28:43,578 - MainProcess - INFO - ✅ av1 done | Output: encoded_outputs/input_day_3_av1.mp4 | Size: 3.95 MB | Time: 528.44s
+2026-04-19 16:28:43,578 - MainProcess - INFO - ✅ svt_av1 done | Output: encoded_outputs/input_day_3_svt_av1.mp4 | Size: 6.56 MB | Time: 42.57s
+2026-04-19 16:28:43,578 - MainProcess - INFO - ✅ h264 done | Output: encoded_outputs/input_night_3_h264.mp4 | Size: 2.98 MB | Time: 36.46s
+2026-04-19 16:28:43,578 - MainProcess - INFO - ✅ h265 done | Output: encoded_outputs/input_night_3_h265.mp4 | Size: 1.65 MB | Time: 880.18s
+2026-04-19 16:28:43,578 - MainProcess - INFO - ✅ av1 done | Output: encoded_outputs/input_night_3_av1.mp4 | Size: 2.71 MB | Time: 690.49s
+2026-04-19 16:28:43,578 - MainProcess - INFO - ✅ svt_av1 done | Output: encoded_outputs/input_night_3_svt_av1.mp4 | Size: 3.75 MB | Time: 23.36s
+2026-04-19 16:28:43,579 - MainProcess - INFO - ✅ h264 done | Output: encoded_outputs/input_day_4_h264.mp4 | Size: 4.23 MB | Time: 16.53s
+2026-04-19 16:28:43,579 - MainProcess - INFO - ✅ h265 done | Output: encoded_outputs/input_day_4_h265.mp4 | Size: 2.43 MB | Time: 853.99s
+2026-04-19 16:28:43,579 - MainProcess - INFO - ✅ av1 done | Output: encoded_outputs/input_day_4_av1.mp4 | Size: 3.42 MB | Time: 701.68s
+2026-04-19 16:28:43,579 - MainProcess - INFO - ✅ svt_av1 done | Output: encoded_outputs/input_day_4_svt_av1.mp4 | Size: 5.81 MB | Time: 14.72s
+2026-04-19 16:28:43,579 - MainProcess - INFO - ✅ h264 done | Output: encoded_outputs/input_night_4_h264.mp4 | Size: 2.28 MB | Time: 11.85s
+2026-04-19 16:28:43,579 - MainProcess - INFO - ✅ h265 done | Output: encoded_outputs/input_night_4_h265.mp4 | Size: 1.31 MB | Time: 763.04s
+2026-04-19 16:28:43,579 - MainProcess - INFO - ✅ av1 done | Output: encoded_outputs/input_night_4_av1.mp4 | Size: 1.89 MB | Time: 552.11s
+2026-04-19 16:28:43,580 - MainProcess - INFO - ✅ svt_av1 done | Output: encoded_outputs/input_night_4_svt_av1.mp4 | Size: 2.70 MB | Time: 15.85s
+2026-04-19 16:28:43,580 - MainProcess - INFO - ✅ h264 done | Output: encoded_outputs/input_day_5_h264.mp4 | Size: 4.83 MB | Time: 9.10s
+2026-04-19 16:28:43,580 - MainProcess - INFO - ✅ h265 done | Output: encoded_outputs/input_day_5_h265.mp4 | Size: 3.04 MB | Time: 601.33s
+2026-04-19 16:28:43,580 - MainProcess - INFO - ✅ av1 done | Output: encoded_outputs/input_day_5_av1.mp4 | Size: 4.61 MB | Time: 272.97s
+2026-04-19 16:28:43,580 - MainProcess - INFO - ✅ svt_av1 done | Output: encoded_outputs/input_day_5_svt_av1.mp4 | Size: 7.12 MB | Time: 7.44s
+2026-04-19 16:28:43,581 - MainProcess - INFO - ✅ h264 done | Output: encoded_outputs/input_night_5_h264.mp4 | Size: 3.20 MB | Time: 7.09s
+2026-04-19 16:28:43,581 - MainProcess - INFO - ✅ h265 done | Output: encoded_outputs/input_night_5_h265.mp4 | Size: 1.98 MB | Time: 478.61s
+2026-04-19 16:28:43,581 - MainProcess - INFO - ✅ av1 done | Output: encoded_outputs/input_night_5_av1.mp4 | Size: 3.36 MB | Time: 315.83s
+2026-04-19 16:28:43,581 - MainProcess - INFO - ✅ svt_av1 done | Output: encoded_outputs/input_night_5_svt_av1.mp4 | Size: 4.53 MB | Time: 5.78s
+2026-04-19 16:28:43,581 - MainProcess - INFO - ✅ h264 done | Output: encoded_outputs/input_day_6_h264.mp4 | Size: 3.97 MB | Time: 4.85s
+2026-04-19 16:28:43,581 - MainProcess - INFO - ✅ h265 done | Output: encoded_outputs/input_day_6_h265.mp4 | Size: 2.44 MB | Time: 311.65s
+2026-04-19 16:28:43,581 - MainProcess - INFO - ✅ av1 done | Output: encoded_outputs/input_day_6_av1.mp4 | Size: 3.61 MB | Time: 192.41s
+2026-04-19 16:28:43,581 - MainProcess - INFO - ✅ svt_av1 done | Output: encoded_outputs/input_day_6_svt_av1.mp4 | Size: 5.36 MB | Time: 5.99s
+2026-04-19 16:28:43,582 - MainProcess - INFO - ✅ h264 done | Output: encoded_outputs/input_night_6_h264.mp4 | Size: 2.94 MB | Time: 4.99s
+2026-04-19 16:28:43,582 - MainProcess - INFO - ✅ h265 done | Output: encoded_outputs/input_night_6_h265.mp4 | Size: 1.72 MB | Time: 179.22s
+2026-04-19 16:28:43,582 - MainProcess - INFO - ✅ av1 done | Output: encoded_outputs/input_night_6_av1.mp4 | Size: 2.83 MB | Time: 141.45s
+2026-04-19 16:28:43,582 - MainProcess - INFO - ✅ svt_av1 done | Output: encoded_outputs/input_night_6_svt_av1.mp4 | Size: 3.62 MB | Time: 5.60s
+2026-04-19 16:28:43,582 - MainProcess - INFO - 
+🚀 All encoding completed! Total generated files: 48/48
+
+2026-04-19 17:16:19,221 - MainProcess - INFO - 
+--- ARCHIVING OLD ENCODER RESULTS ---
+2026-04-19 17:16:19,221 - MainProcess - INFO - 📦 Moved input_day_1_av1.mp4 to encoded_outputs_archive
+2026-04-19 17:16:19,221 - MainProcess - INFO - 📦 Moved input_day_1_vp9.mp4 to encoded_outputs_archive
+2026-04-19 17:16:19,221 - MainProcess - INFO - 📦 Moved input_day_2_av1.mp4 to encoded_outputs_archive
+2026-04-19 17:16:19,221 - MainProcess - INFO - 📦 Moved input_day_2_vp9.mp4 to encoded_outputs_archive
+2026-04-19 17:16:19,221 - MainProcess - INFO - 📦 Moved input_day_3_av1.mp4 to encoded_outputs_archive
+2026-04-19 17:16:19,221 - MainProcess - INFO - 📦 Moved input_day_4_av1.mp4 to encoded_outputs_archive
+2026-04-19 17:16:19,221 - MainProcess - INFO - 📦 Moved input_day_5_av1.mp4 to encoded_outputs_archive
+2026-04-19 17:16:19,221 - MainProcess - INFO - 📦 Moved input_day_6_av1.mp4 to encoded_outputs_archive
+2026-04-19 17:16:19,221 - MainProcess - INFO - 📦 Moved input_night_1_av1.mp4 to encoded_outputs_archive
+2026-04-19 17:16:19,221 - MainProcess - INFO - 📦 Moved input_night_1_vp9.mp4 to encoded_outputs_archive
+2026-04-19 17:16:19,221 - MainProcess - INFO - 📦 Moved input_night_2_av1.mp4 to encoded_outputs_archive
+2026-04-19 17:16:19,221 - MainProcess - INFO - 📦 Moved input_night_3_av1.mp4 to encoded_outputs_archive
+2026-04-19 17:16:19,221 - MainProcess - INFO - 📦 Moved input_night_4_av1.mp4 to encoded_outputs_archive
+2026-04-19 17:16:19,221 - MainProcess - INFO - 📦 Moved input_night_5_av1.mp4 to encoded_outputs_archive
+2026-04-19 17:16:19,221 - MainProcess - INFO - 📦 Moved input_night_6_av1.mp4 to encoded_outputs_archive
+2026-04-19 17:16:19,221 - MainProcess - INFO - Verification: 36 files remain in encoded_outputs
+2026-04-19 17:16:19,221 - MainProcess - INFO - Verification: 15 files archived in encoded_outputs_archive
+2026-04-19 17:19:38,405 - MainProcess - INFO - 
+--- STARTING EVALUATION PIPELINE ---
+2026-04-19 17:19:38,405 - MainProcess - INFO - 🚀 Using multiprocessing with 12 workers for evaluation...
+2026-04-19 17:20:46,424 - MainProcess - INFO - ✅ Evaluated input_day_1_h264.mp4: PSNR=43.64, SSIM=0.9884, Size=4.26MB, Bitrate=2376.97kbps
+2026-04-19 17:20:46,424 - MainProcess - INFO - ✅ Evaluated input_day_1_h265.mp4: PSNR=39.88, SSIM=0.9758, Size=2.15MB, Bitrate=1201.46kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_day_1_svt_av1.mp4: PSNR=42.49, SSIM=0.9831, Size=4.50MB, Bitrate=2505.66kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_night_1_h264.mp4: PSNR=46.88, SSIM=0.9926, Size=2.72MB, Bitrate=1518.89kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_night_1_h265.mp4: PSNR=42.87, SSIM=0.9840, Size=1.29MB, Bitrate=718.11kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_night_1_svt_av1.mp4: PSNR=44.87, SSIM=0.9885, Size=2.45MB, Bitrate=1362.69kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_day_2_h264.mp4: PSNR=41.97, SSIM=0.9909, Size=4.76MB, Bitrate=2654.38kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_day_2_h265.mp4: PSNR=37.90, SSIM=0.9802, Size=2.57MB, Bitrate=1431.13kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_day_2_svt_av1.mp4: PSNR=39.76, SSIM=0.9843, Size=6.19MB, Bitrate=3454.07kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_night_2_h264.mp4: PSNR=42.56, SSIM=0.9831, Size=2.69MB, Bitrate=1499.65kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_night_2_h265.mp4: PSNR=41.09, SSIM=0.9779, Size=1.50MB, Bitrate=835.00kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_night_2_svt_av1.mp4: PSNR=41.67, SSIM=0.9850, Size=3.21MB, Bitrate=1789.42kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_day_3_h264.mp4: PSNR=41.56, SSIM=0.9847, Size=4.46MB, Bitrate=2484.98kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_day_3_h265.mp4: PSNR=38.89, SSIM=0.9731, Size=2.59MB, Bitrate=1445.20kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_day_3_svt_av1.mp4: PSNR=31.89, SSIM=0.9635, Size=6.56MB, Bitrate=3647.47kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_night_3_h264.mp4: PSNR=43.57, SSIM=0.9867, Size=2.98MB, Bitrate=1663.79kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_night_3_h265.mp4: PSNR=41.50, SSIM=0.9794, Size=1.65MB, Bitrate=919.96kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_night_3_svt_av1.mp4: PSNR=41.70, SSIM=0.9812, Size=3.75MB, Bitrate=2083.36kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_day_4_h264.mp4: PSNR=41.50, SSIM=0.9865, Size=4.23MB, Bitrate=2359.39kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_day_4_h265.mp4: PSNR=39.17, SSIM=0.9773, Size=2.43MB, Bitrate=1352.59kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_day_4_svt_av1.mp4: PSNR=40.71, SSIM=0.9813, Size=5.81MB, Bitrate=3239.36kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_night_4_h264.mp4: PSNR=45.33, SSIM=0.9906, Size=2.28MB, Bitrate=1271.85kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_night_4_h265.mp4: PSNR=43.32, SSIM=0.9854, Size=1.31MB, Bitrate=728.34kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_night_4_svt_av1.mp4: PSNR=42.90, SSIM=0.9850, Size=2.70MB, Bitrate=1504.45kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_day_5_h264.mp4: PSNR=40.82, SSIM=0.9834, Size=4.83MB, Bitrate=2694.17kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_day_5_h265.mp4: PSNR=38.45, SSIM=0.9722, Size=3.04MB, Bitrate=1695.66kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_day_5_svt_av1.mp4: PSNR=40.40, SSIM=0.9786, Size=7.12MB, Bitrate=3969.14kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_night_5_h264.mp4: PSNR=43.77, SSIM=0.9872, Size=3.20MB, Bitrate=1785.24kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_night_5_h265.mp4: PSNR=41.48, SSIM=0.9791, Size=1.98MB, Bitrate=1105.52kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_night_5_svt_av1.mp4: PSNR=41.95, SSIM=0.9817, Size=4.53MB, Bitrate=2527.81kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_day_6_h264.mp4: PSNR=42.29, SSIM=0.9845, Size=3.97MB, Bitrate=2214.39kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_day_6_h265.mp4: PSNR=39.89, SSIM=0.9737, Size=2.44MB, Bitrate=1362.29kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_day_6_svt_av1.mp4: PSNR=41.50, SSIM=0.9791, Size=5.36MB, Bitrate=2979.08kbps
+2026-04-19 17:20:46,425 - MainProcess - INFO - ✅ Evaluated input_night_6_h264.mp4: PSNR=43.99, SSIM=0.9847, Size=2.94MB, Bitrate=1639.48kbps
+2026-04-19 17:20:46,426 - MainProcess - INFO - ✅ Evaluated input_night_6_h265.mp4: PSNR=41.97, SSIM=0.9760, Size=1.72MB, Bitrate=961.16kbps
+2026-04-19 17:20:46,426 - MainProcess - INFO - ✅ Evaluated input_night_6_svt_av1.mp4: PSNR=42.52, SSIM=0.9802, Size=3.62MB, Bitrate=2013.23kbps
+2026-04-19 17:20:46,427 - MainProcess - INFO - 
+📁 Saved all results to evaluation_results.csv
+2026-04-19 17:20:46,427 - MainProcess - INFO - 
+--- FINAL ENCODER SUMMARY ---
+2026-04-19 17:20:46,427 - MainProcess - INFO - [h264] Avg PSNR: 43.16 | Avg SSIM: 0.9870 | Avg Size: 3.61 MB
+2026-04-19 17:20:46,427 - MainProcess - INFO - [h265] Avg PSNR: 40.53 | Avg SSIM: 0.9778 | Avg Size: 2.06 MB
+2026-04-19 17:20:46,427 - MainProcess - INFO - [svt_av1] Avg PSNR: 41.03 | Avg SSIM: 0.9810 | Avg Size: 4.65 MB
+2026-04-19 17:20:46,427 - MainProcess - INFO - 
+🏆 Best Compression (smallest avg size): h265
+2026-04-19 17:20:46,427 - MainProcess - INFO - 🏆 Best Quality (highest PSNR): h264
+2026-04-19 17:20:46,427 - MainProcess - INFO - 🏆 Best Quality (highest SSIM): h264
+2026-04-19 17:44:31,147 - MainProcess - INFO - 
+--- RESUMED PROCESS (OPTIMIZED & PARALLELIZED) ---
+2026-04-19 17:44:31,148 - MainProcess - INFO - 🚀 Using multiprocessing with 12 parallel capabilities...
+2026-04-19 17:44:31,887 - SpawnPoolWorker-3 - INFO - ➡ Encoding with av1 for input_day_1.mp4...
+2026-04-19 17:44:31,888 - SpawnPoolWorker-7 - INFO - ➡ Encoding with av1 for input_night_1.mp4...
+2026-04-19 17:44:31,918 - SpawnPoolWorker-11 - INFO - ➡ Encoding with av1 for input_day_2.mp4...
+2026-04-19 17:44:33,132 - SpawnPoolWorker-4 - INFO - ➡ Encoding with av1 for input_night_2.mp4...
+2026-04-19 17:44:34,702 - SpawnPoolWorker-5 - INFO - ➡ Encoding with av1 for input_day_3.mp4...
+2026-04-19 17:44:36,493 - SpawnPoolWorker-2 - INFO - ➡ Encoding with av1 for input_night_3.mp4...
+2026-04-19 17:44:39,421 - SpawnPoolWorker-10 - INFO - ➡ Encoding with av1 for input_day_4.mp4...
+2026-04-19 17:44:42,810 - SpawnPoolWorker-6 - INFO - ➡ Encoding with av1 for input_night_4.mp4...
+2026-04-19 17:44:47,864 - SpawnPoolWorker-8 - INFO - ➡ Encoding with av1 for input_day_5.mp4...
+2026-04-19 17:44:55,080 - SpawnPoolWorker-9 - INFO - ➡ Encoding with av1 for input_night_5.mp4...
+2026-04-19 17:45:01,632 - SpawnPoolWorker-1 - INFO - ➡ Encoding with av1 for input_day_6.mp4...
+2026-04-19 17:45:15,209 - SpawnPoolWorker-12 - INFO - ➡ Encoding with av1 for input_night_6.mp4...
+2026-04-19 17:52:39,831 - MainProcess - INFO - ⏭️ Skipped: h264 for input_day_1.mp4 (already exists and valid)
+2026-04-19 17:52:39,831 - MainProcess - INFO - ⏭️ Skipped: h265 for input_day_1.mp4 (already exists and valid)
+2026-04-19 17:52:39,831 - MainProcess - INFO - ✅ av1 done | Output: encoded_outputs/input_day_1_av1.mp4 | Size: 3.05 MB | Time: 328.00s
+2026-04-19 17:52:39,831 - MainProcess - INFO - ⏭️ Skipped: svt_av1 for input_day_1.mp4 (already exists and valid)
+2026-04-19 17:52:39,831 - MainProcess - INFO - ⏭️ Skipped: h264 for input_night_1.mp4 (already exists and valid)
+2026-04-19 17:52:39,831 - MainProcess - INFO - ⏭️ Skipped: h265 for input_night_1.mp4 (already exists and valid)
+2026-04-19 17:52:39,831 - MainProcess - INFO - ✅ av1 done | Output: encoded_outputs/input_night_1_av1.mp4 | Size: 2.13 MB | Time: 224.39s
+2026-04-19 17:52:39,831 - MainProcess - INFO - ⏭️ Skipped: svt_av1 for input_night_1.mp4 (already exists and valid)
+2026-04-19 17:52:39,832 - MainProcess - INFO - ⏭️ Skipped: h264 for input_day_2.mp4 (already exists and valid)
+2026-04-19 17:52:39,832 - MainProcess - INFO - ⏭️ Skipped: h265 for input_day_2.mp4 (already exists and valid)
+2026-04-19 17:52:39,832 - MainProcess - INFO - ✅ av1 done | Output: encoded_outputs/input_day_2_av1.mp4 | Size: 4.12 MB | Time: 228.83s
+2026-04-19 17:52:39,832 - MainProcess - INFO - ⏭️ Skipped: svt_av1 for input_day_2.mp4 (already exists and valid)
+2026-04-19 17:52:39,832 - MainProcess - INFO - ⏭️ Skipped: h264 for input_night_2.mp4 (already exists and valid)
+2026-04-19 17:52:39,832 - MainProcess - INFO - ⏭️ Skipped: h265 for input_night_2.mp4 (already exists and valid)
+2026-04-19 17:52:39,832 - MainProcess - INFO - ✅ av1 done | Output: encoded_outputs/input_night_2_av1.mp4 | Size: 2.58 MB | Time: 215.37s
+2026-04-19 17:52:39,832 - MainProcess - INFO - ⏭️ Skipped: svt_av1 for input_night_2.mp4 (already exists and valid)
+2026-04-19 17:52:39,832 - MainProcess - INFO - ⏭️ Skipped: h264 for input_day_3.mp4 (already exists and valid)
+2026-04-19 17:52:39,832 - MainProcess - INFO - ⏭️ Skipped: h265 for input_day_3.mp4 (already exists and valid)
+2026-04-19 17:52:39,832 - MainProcess - INFO - ✅ av1 done | Output: encoded_outputs/input_day_3_av1.mp4 | Size: 3.95 MB | Time: 396.34s
+2026-04-19 17:52:39,832 - MainProcess - INFO - ⏭️ Skipped: svt_av1 for input_day_3.mp4 (already exists and valid)
+2026-04-19 17:52:39,832 - MainProcess - INFO - ⏭️ Skipped: h264 for input_night_3.mp4 (already exists and valid)
+2026-04-19 17:52:39,832 - MainProcess - INFO - ⏭️ Skipped: h265 for input_night_3.mp4 (already exists and valid)
+2026-04-19 17:52:39,832 - MainProcess - INFO - ✅ av1 done | Output: encoded_outputs/input_night_3_av1.mp4 | Size: 2.71 MB | Time: 465.03s
+2026-04-19 17:52:39,832 - MainProcess - INFO - ⏭️ Skipped: svt_av1 for input_night_3.mp4 (already exists and valid)
+2026-04-19 17:52:39,832 - MainProcess - INFO - ⏭️ Skipped: h264 for input_day_4.mp4 (already exists and valid)
+2026-04-19 17:52:39,832 - MainProcess - INFO - ⏭️ Skipped: h265 for input_day_4.mp4 (already exists and valid)
+2026-04-19 17:52:39,833 - MainProcess - INFO - ✅ av1 done | Output: encoded_outputs/input_day_4_av1.mp4 | Size: 3.42 MB | Time: 479.91s
+2026-04-19 17:52:39,833 - MainProcess - INFO - ⏭️ Skipped: svt_av1 for input_day_4.mp4 (already exists and valid)
+2026-04-19 17:52:39,833 - MainProcess - INFO - ⏭️ Skipped: h264 for input_night_4.mp4 (already exists and valid)
+2026-04-19 17:52:39,833 - MainProcess - INFO - ⏭️ Skipped: h265 for input_night_4.mp4 (already exists and valid)
+2026-04-19 17:52:39,833 - MainProcess - INFO - ✅ av1 done | Output: encoded_outputs/input_night_4_av1.mp4 | Size: 1.89 MB | Time: 440.49s
+2026-04-19 17:52:39,833 - MainProcess - INFO - ⏭️ Skipped: svt_av1 for input_night_4.mp4 (already exists and valid)
+2026-04-19 17:52:39,833 - MainProcess - INFO - ⏭️ Skipped: h264 for input_day_5.mp4 (already exists and valid)
+2026-04-19 17:52:39,833 - MainProcess - INFO - ⏭️ Skipped: h265 for input_day_5.mp4 (already exists and valid)
+2026-04-19 17:52:39,833 - MainProcess - INFO - ✅ av1 done | Output: encoded_outputs/input_day_5_av1.mp4 | Size: 4.61 MB | Time: 311.09s
+2026-04-19 17:52:39,833 - MainProcess - INFO - ⏭️ Skipped: svt_av1 for input_day_5.mp4 (already exists and valid)
+2026-04-19 17:52:39,833 - MainProcess - INFO - ⏭️ Skipped: h264 for input_night_5.mp4 (already exists and valid)
+2026-04-19 17:52:39,833 - MainProcess - INFO - ⏭️ Skipped: h265 for input_night_5.mp4 (already exists and valid)
+2026-04-19 17:52:39,833 - MainProcess - INFO - ✅ av1 done | Output: encoded_outputs/input_night_5_av1.mp4 | Size: 3.36 MB | Time: 358.20s
+2026-04-19 17:52:39,833 - MainProcess - INFO - ⏭️ Skipped: svt_av1 for input_night_5.mp4 (already exists and valid)
+2026-04-19 17:52:39,833 - MainProcess - INFO - ⏭️ Skipped: h264 for input_day_6.mp4 (already exists and valid)
+2026-04-19 17:52:39,833 - MainProcess - INFO - ⏭️ Skipped: h265 for input_day_6.mp4 (already exists and valid)
+2026-04-19 17:52:39,833 - MainProcess - INFO - ✅ av1 done | Output: encoded_outputs/input_day_6_av1.mp4 | Size: 3.61 MB | Time: 283.65s
+2026-04-19 17:52:39,833 - MainProcess - INFO - ⏭️ Skipped: svt_av1 for input_day_6.mp4 (already exists and valid)
+2026-04-19 17:52:39,834 - MainProcess - INFO - ⏭️ Skipped: h264 for input_night_6.mp4 (already exists and valid)
+2026-04-19 17:52:39,834 - MainProcess - INFO - ⏭️ Skipped: h265 for input_night_6.mp4 (already exists and valid)
+2026-04-19 17:52:39,834 - MainProcess - INFO - ✅ av1 done | Output: encoded_outputs/input_night_6_av1.mp4 | Size: 2.83 MB | Time: 280.71s
+2026-04-19 17:52:39,834 - MainProcess - INFO - ⏭️ Skipped: svt_av1 for input_night_6.mp4 (already exists and valid)
+2026-04-19 17:52:39,834 - MainProcess - INFO - 
+🚀 All encoding completed! Total generated files: 48/48
+[2026-04-19 17:54:25] ===== STARTED / RESUMED PROCESS (4 ENCODERS) =====
+[2026-04-19 17:54:25] ⚡ Using 6 parallel workers
+[2026-04-19 17:54:25] ▶ Encoding input_day_1.mp4 with vp9
+[2026-04-19 17:54:25] ▶ Encoding input_night_1.mp4 with vp9
+[2026-04-19 17:54:25] ▶ Encoding input_day_2.mp4 with vp9
+[2026-04-19 17:54:25] ⏭️ Skipped: encoded_outputs/input_day_1_h264.mp4
+[2026-04-19 17:54:25] ⏭️ Skipped: encoded_outputs/input_day_1_h265.mp4
+[2026-04-19 17:54:25] ⏭️ Skipped: encoded_outputs/input_night_2_h264.mp4
+[2026-04-19 17:54:25] ⏭️ Skipped: encoded_outputs/input_night_2_h265.mp4
+[2026-04-19 17:54:25] ▶ Encoding input_night_2.mp4 with vp9
+[2026-04-19 17:54:26] ⏭️ Skipped: encoded_outputs/input_night_1_h264.mp4
+[2026-04-19 17:54:26] ⏭️ Skipped: encoded_outputs/input_night_1_h265.mp4
+[2026-04-19 17:54:26] ⏭️ Skipped: encoded_outputs/input_day_3_h264.mp4
+[2026-04-19 17:54:26] ⏭️ Skipped: encoded_outputs/input_day_3_h265.mp4
+[2026-04-19 17:54:26] ▶ Encoding input_day_3.mp4 with vp9
+[2026-04-19 17:54:27] ⏭️ Skipped: encoded_outputs/input_day_2_h264.mp4
+[2026-04-19 17:54:27] ⏭️ Skipped: encoded_outputs/input_day_2_h265.mp4
+[2026-04-19 17:54:27] ⏭️ Skipped: encoded_outputs/input_night_3_h264.mp4
+[2026-04-19 17:54:27] ⏭️ Skipped: encoded_outputs/input_night_3_h265.mp4
+[2026-04-19 17:54:27] ▶ Encoding input_night_3.mp4 with vp9
+[2026-04-19 17:55:55] ✅ Done: encoded_outputs/input_day_1_vp9.mp4 | Size: 4.24 MB | Time: 89.87s
+[2026-04-19 17:55:56] ⏭️ Skipped: encoded_outputs/input_day_1_svt_av1.mp4
+[2026-04-19 17:55:57] ⏭️ Skipped: encoded_outputs/input_day_4_h264.mp4
+[2026-04-19 17:55:57] ⏭️ Skipped: encoded_outputs/input_day_4_h265.mp4
+[2026-04-19 17:55:57] ▶ Encoding input_day_4.mp4 with vp9
+[2026-04-19 17:55:59] ✅ Done: encoded_outputs/input_day_3_vp9.mp4 | Size: 5.31 MB | Time: 92.78s
+[2026-04-19 17:55:59] ⏭️ Skipped: encoded_outputs/input_day_3_svt_av1.mp4
+[2026-04-19 17:55:59] ✅ Done: encoded_outputs/input_night_1_vp9.mp4 | Size: 2.75 MB | Time: 94.13s
+[2026-04-19 17:55:59] ⏭️ Skipped: encoded_outputs/input_night_1_svt_av1.mp4
+[2026-04-19 17:55:59] ⏭️ Skipped: encoded_outputs/input_night_4_h264.mp4
+[2026-04-19 17:55:59] ▶ Encoding input_night_4.mp4 with vp9
+[2026-04-19 17:56:00] ⏭️ Skipped: encoded_outputs/input_night_4_h265.mp4
+[2026-04-19 17:56:00] ⏭️ Skipped: encoded_outputs/input_day_5_h264.mp4
+[2026-04-19 17:56:01] ⏭️ Skipped: encoded_outputs/input_day_5_h265.mp4
+[2026-04-19 17:56:01] ▶ Encoding input_day_5.mp4 with vp9
+[2026-04-19 17:56:02] ✅ Done: encoded_outputs/input_day_2_vp9.mp4 | Size: 5.37 MB | Time: 96.64s
+[2026-04-19 17:56:02] ⏭️ Skipped: encoded_outputs/input_day_2_svt_av1.mp4
+[2026-04-19 17:56:03] ⏭️ Skipped: encoded_outputs/input_night_5_h264.mp4
+[2026-04-19 17:56:03] ⏭️ Skipped: encoded_outputs/input_night_5_h265.mp4
+[2026-04-19 17:56:03] ▶ Encoding input_night_5.mp4 with vp9
+[2026-04-19 17:56:07] ✅ Done: encoded_outputs/input_night_2_vp9.mp4 | Size: 3.39 MB | Time: 101.86s
+[2026-04-19 17:56:08] ⏭️ Skipped: encoded_outputs/input_night_2_svt_av1.mp4
+[2026-04-19 17:56:08] ⏭️ Skipped: encoded_outputs/input_day_6_h264.mp4
+[2026-04-19 17:56:09] ⏭️ Skipped: encoded_outputs/input_day_6_h265.mp4
+[2026-04-19 17:56:09] ▶ Encoding input_day_6.mp4 with vp9
+[2026-04-19 17:56:14] ✅ Done: encoded_outputs/input_night_3_vp9.mp4 | Size: 3.89 MB | Time: 106.30s
+[2026-04-19 17:56:15] ⏭️ Skipped: encoded_outputs/input_night_3_svt_av1.mp4
+[2026-04-19 17:56:15] ⏭️ Skipped: encoded_outputs/input_night_6_h264.mp4
+[2026-04-19 17:56:16] ⏭️ Skipped: encoded_outputs/input_night_6_h265.mp4
+[2026-04-19 17:56:16] ▶ Encoding input_night_6.mp4 with vp9
+[2026-04-19 17:57:37] ✅ Done: encoded_outputs/input_night_4_vp9.mp4 | Size: 2.78 MB | Time: 97.81s
+[2026-04-19 17:57:39] ⏭️ Skipped: encoded_outputs/input_night_4_svt_av1.mp4
+[2026-04-19 17:57:40] ✅ Done: encoded_outputs/input_day_4_vp9.mp4 | Size: 4.92 MB | Time: 102.68s
+[2026-04-19 17:57:40] ⏭️ Skipped: encoded_outputs/input_day_4_svt_av1.mp4
+[2026-04-19 17:57:48] ✅ Done: encoded_outputs/input_day_5_vp9.mp4 | Size: 5.96 MB | Time: 107.55s
+[2026-04-19 17:57:49] ⏭️ Skipped: encoded_outputs/input_day_5_svt_av1.mp4
+[2026-04-19 17:57:50] ✅ Done: encoded_outputs/input_night_5_vp9.mp4 | Size: 4.45 MB | Time: 106.87s
+[2026-04-19 17:57:50] ⏭️ Skipped: encoded_outputs/input_night_5_svt_av1.mp4
+[2026-04-19 17:57:52] ✅ Done: encoded_outputs/input_day_6_vp9.mp4 | Size: 4.78 MB | Time: 103.56s
+[2026-04-19 17:57:53] ⏭️ Skipped: encoded_outputs/input_day_6_svt_av1.mp4
+[2026-04-19 17:57:59] ✅ Done: encoded_outputs/input_night_6_vp9.mp4 | Size: 3.88 MB | Time: 102.97s
+[2026-04-19 17:57:59] ⏭️ Skipped: encoded_outputs/input_night_6_svt_av1.mp4
+[2026-04-19 17:57:59] 🚀 ALL ENCODING COMPLETED (4 ENCODERS)
+2026-04-19 18:01:21,319 - MainProcess - INFO - 
+--- STARTING EVALUATION PIPELINE ---
+2026-04-19 18:01:21,319 - MainProcess - INFO - 🚀 Using multiprocessing with 12 workers for evaluation...
+2026-04-19 18:02:57,781 - MainProcess - INFO - ✅ Evaluated input_day_1_h264.mp4: PSNR=43.64, SSIM=0.9884, Size=4.26MB, Bitrate=2376.97kbps
+2026-04-19 18:02:57,781 - MainProcess - INFO - ✅ Evaluated input_day_1_h265.mp4: PSNR=39.88, SSIM=0.9758, Size=2.15MB, Bitrate=1201.46kbps
+2026-04-19 18:02:57,781 - MainProcess - INFO - ✅ Evaluated input_day_1_vp9.mp4: PSNR=42.57, SSIM=0.9817, Size=4.24MB, Bitrate=2356.15kbps
+2026-04-19 18:02:57,781 - MainProcess - INFO - ✅ Evaluated input_day_1_svt_av1.mp4: PSNR=42.49, SSIM=0.9831, Size=4.50MB, Bitrate=2505.66kbps
+2026-04-19 18:02:57,782 - MainProcess - INFO - ✅ Evaluated input_night_1_h264.mp4: PSNR=46.88, SSIM=0.9926, Size=2.72MB, Bitrate=1518.89kbps
+2026-04-19 18:02:57,782 - MainProcess - INFO - ✅ Evaluated input_night_1_h265.mp4: PSNR=42.87, SSIM=0.9840, Size=1.29MB, Bitrate=718.11kbps
+2026-04-19 18:02:57,782 - MainProcess - INFO - ✅ Evaluated input_night_1_vp9.mp4: PSNR=46.49, SSIM=0.9911, Size=2.75MB, Bitrate=1528.35kbps
+2026-04-19 18:02:57,782 - MainProcess - INFO - ✅ Evaluated input_night_1_svt_av1.mp4: PSNR=44.87, SSIM=0.9885, Size=2.45MB, Bitrate=1362.69kbps
+2026-04-19 18:02:57,782 - MainProcess - INFO - ✅ Evaluated input_day_2_h264.mp4: PSNR=41.97, SSIM=0.9909, Size=4.76MB, Bitrate=2654.38kbps
+2026-04-19 18:02:57,782 - MainProcess - INFO - ✅ Evaluated input_day_2_h265.mp4: PSNR=37.90, SSIM=0.9802, Size=2.57MB, Bitrate=1431.13kbps
+2026-04-19 18:02:57,782 - MainProcess - INFO - ✅ Evaluated input_day_2_vp9.mp4: PSNR=40.95, SSIM=0.9857, Size=5.37MB, Bitrate=2997.19kbps
+2026-04-19 18:02:57,782 - MainProcess - INFO - ✅ Evaluated input_day_2_svt_av1.mp4: PSNR=39.76, SSIM=0.9843, Size=6.19MB, Bitrate=3454.07kbps
+2026-04-19 18:02:57,782 - MainProcess - INFO - ✅ Evaluated input_night_2_h264.mp4: PSNR=42.56, SSIM=0.9831, Size=2.69MB, Bitrate=1499.65kbps
+2026-04-19 18:02:57,782 - MainProcess - INFO - ✅ Evaluated input_night_2_h265.mp4: PSNR=41.09, SSIM=0.9779, Size=1.50MB, Bitrate=835.00kbps
+2026-04-19 18:02:57,782 - MainProcess - INFO - ✅ Evaluated input_night_2_vp9.mp4: PSNR=44.35, SSIM=0.9885, Size=3.39MB, Bitrate=1890.86kbps
+2026-04-19 18:02:57,782 - MainProcess - INFO - ✅ Evaluated input_night_2_svt_av1.mp4: PSNR=41.67, SSIM=0.9850, Size=3.21MB, Bitrate=1789.42kbps
+2026-04-19 18:02:57,783 - MainProcess - INFO - ✅ Evaluated input_day_3_h264.mp4: PSNR=41.56, SSIM=0.9847, Size=4.46MB, Bitrate=2484.98kbps
+2026-04-19 18:02:57,783 - MainProcess - INFO - ✅ Evaluated input_day_3_h265.mp4: PSNR=38.89, SSIM=0.9731, Size=2.59MB, Bitrate=1445.20kbps
+2026-04-19 18:02:57,783 - MainProcess - INFO - ✅ Evaluated input_day_3_vp9.mp4: PSNR=42.21, SSIM=0.9819, Size=5.31MB, Bitrate=2951.19kbps
+2026-04-19 18:02:57,783 - MainProcess - INFO - ✅ Evaluated input_day_3_svt_av1.mp4: PSNR=31.89, SSIM=0.9635, Size=6.56MB, Bitrate=3647.47kbps
+2026-04-19 18:02:57,783 - MainProcess - INFO - ✅ Evaluated input_night_3_h264.mp4: PSNR=43.57, SSIM=0.9867, Size=2.98MB, Bitrate=1663.79kbps
+2026-04-19 18:02:57,783 - MainProcess - INFO - ✅ Evaluated input_night_3_h265.mp4: PSNR=41.50, SSIM=0.9794, Size=1.65MB, Bitrate=919.96kbps
+2026-04-19 18:02:57,783 - MainProcess - INFO - ✅ Evaluated input_night_3_vp9.mp4: PSNR=45.63, SSIM=0.9899, Size=3.89MB, Bitrate=2163.80kbps
+2026-04-19 18:02:57,783 - MainProcess - INFO - ✅ Evaluated input_night_3_svt_av1.mp4: PSNR=41.70, SSIM=0.9812, Size=3.75MB, Bitrate=2083.36kbps
+2026-04-19 18:02:57,783 - MainProcess - INFO - ✅ Evaluated input_day_4_h264.mp4: PSNR=41.50, SSIM=0.9865, Size=4.23MB, Bitrate=2359.39kbps
+2026-04-19 18:02:57,784 - MainProcess - INFO - ✅ Evaluated input_day_4_h265.mp4: PSNR=39.17, SSIM=0.9773, Size=2.43MB, Bitrate=1352.59kbps
+2026-04-19 18:02:57,784 - MainProcess - INFO - ✅ Evaluated input_day_4_vp9.mp4: PSNR=42.60, SSIM=0.9856, Size=4.92MB, Bitrate=2746.40kbps
+2026-04-19 18:02:57,784 - MainProcess - INFO - ✅ Evaluated input_day_4_svt_av1.mp4: PSNR=40.71, SSIM=0.9813, Size=5.81MB, Bitrate=3239.36kbps
+2026-04-19 18:02:57,784 - MainProcess - INFO - ✅ Evaluated input_night_4_h264.mp4: PSNR=45.33, SSIM=0.9906, Size=2.28MB, Bitrate=1271.85kbps
+2026-04-19 18:02:57,784 - MainProcess - INFO - ✅ Evaluated input_night_4_h265.mp4: PSNR=43.32, SSIM=0.9854, Size=1.31MB, Bitrate=728.34kbps
+2026-04-19 18:02:57,784 - MainProcess - INFO - ✅ Evaluated input_night_4_vp9.mp4: PSNR=47.23, SSIM=0.9928, Size=2.78MB, Bitrate=1547.94kbps
+2026-04-19 18:02:57,784 - MainProcess - INFO - ✅ Evaluated input_night_4_svt_av1.mp4: PSNR=42.90, SSIM=0.9850, Size=2.70MB, Bitrate=1504.45kbps
+2026-04-19 18:02:57,784 - MainProcess - INFO - ✅ Evaluated input_day_5_h264.mp4: PSNR=40.82, SSIM=0.9834, Size=4.83MB, Bitrate=2694.17kbps
+2026-04-19 18:02:57,784 - MainProcess - INFO - ✅ Evaluated input_day_5_h265.mp4: PSNR=38.45, SSIM=0.9722, Size=3.04MB, Bitrate=1695.66kbps
+2026-04-19 18:02:57,784 - MainProcess - INFO - ✅ Evaluated input_day_5_vp9.mp4: PSNR=41.95, SSIM=0.9823, Size=5.96MB, Bitrate=3325.32kbps
+2026-04-19 18:02:57,784 - MainProcess - INFO - ✅ Evaluated input_day_5_svt_av1.mp4: PSNR=40.40, SSIM=0.9786, Size=7.12MB, Bitrate=3969.14kbps
+2026-04-19 18:02:57,784 - MainProcess - INFO - ✅ Evaluated input_night_5_h264.mp4: PSNR=43.77, SSIM=0.9872, Size=3.20MB, Bitrate=1785.24kbps
+2026-04-19 18:02:57,784 - MainProcess - INFO - ✅ Evaluated input_night_5_h265.mp4: PSNR=41.48, SSIM=0.9791, Size=1.98MB, Bitrate=1105.52kbps
+2026-04-19 18:02:57,785 - MainProcess - INFO - ✅ Evaluated input_night_5_vp9.mp4: PSNR=45.82, SSIM=0.9901, Size=4.45MB, Bitrate=2482.36kbps
+2026-04-19 18:02:57,785 - MainProcess - INFO - ✅ Evaluated input_night_5_svt_av1.mp4: PSNR=41.95, SSIM=0.9817, Size=4.53MB, Bitrate=2527.81kbps
+2026-04-19 18:02:57,785 - MainProcess - INFO - ✅ Evaluated input_day_6_h264.mp4: PSNR=42.29, SSIM=0.9845, Size=3.97MB, Bitrate=2214.39kbps
+2026-04-19 18:02:57,785 - MainProcess - INFO - ✅ Evaluated input_day_6_h265.mp4: PSNR=39.89, SSIM=0.9737, Size=2.44MB, Bitrate=1362.29kbps
+2026-04-19 18:02:57,785 - MainProcess - INFO - ✅ Evaluated input_day_6_vp9.mp4: PSNR=43.07, SSIM=0.9821, Size=4.78MB, Bitrate=2661.47kbps
+2026-04-19 18:02:57,785 - MainProcess - INFO - ✅ Evaluated input_day_6_svt_av1.mp4: PSNR=41.50, SSIM=0.9791, Size=5.36MB, Bitrate=2979.08kbps
+2026-04-19 18:02:57,785 - MainProcess - INFO - ✅ Evaluated input_night_6_h264.mp4: PSNR=43.99, SSIM=0.9847, Size=2.94MB, Bitrate=1639.48kbps
+2026-04-19 18:02:57,785 - MainProcess - INFO - ✅ Evaluated input_night_6_h265.mp4: PSNR=41.97, SSIM=0.9760, Size=1.72MB, Bitrate=961.16kbps
+2026-04-19 18:02:57,785 - MainProcess - INFO - ✅ Evaluated input_night_6_vp9.mp4: PSNR=45.89, SSIM=0.9877, Size=3.88MB, Bitrate=2156.74kbps
+2026-04-19 18:02:57,786 - MainProcess - INFO - ✅ Evaluated input_night_6_svt_av1.mp4: PSNR=42.52, SSIM=0.9802, Size=3.62MB, Bitrate=2013.23kbps
+2026-04-19 18:02:57,788 - MainProcess - INFO - 
+📁 Saved all results to evaluation_results.csv
+2026-04-19 18:02:57,789 - MainProcess - INFO - 
+--- FINAL ENCODER SUMMARY ---
+2026-04-19 18:02:57,789 - MainProcess - INFO - [h264] Avg PSNR: 43.16 | Avg SSIM: 0.9870 | Avg Size: 3.61 MB
+2026-04-19 18:02:57,789 - MainProcess - INFO - [h265] Avg PSNR: 40.53 | Avg SSIM: 0.9778 | Avg Size: 2.06 MB
+2026-04-19 18:02:57,789 - MainProcess - INFO - [vp9] Avg PSNR: 44.06 | Avg SSIM: 0.9866 | Avg Size: 4.31 MB
+2026-04-19 18:02:57,789 - MainProcess - INFO - [svt_av1] Avg PSNR: 41.03 | Avg SSIM: 0.9810 | Avg Size: 4.65 MB
+2026-04-19 18:02:57,790 - MainProcess - INFO - 
+🏆 Best Compression (smallest avg size): h265
+2026-04-19 18:02:57,790 - MainProcess - INFO - 🏆 Best Quality (highest PSNR): vp9
+2026-04-19 18:02:57,790 - MainProcess - INFO - 🏆 Best Quality (highest SSIM): h264
+
+==========================================
+--- DIRECTORY REORGANIZATION LOG ---
+==========================================
+
+==========================================
+--- DIRECTORY REORGANIZATION LOG ---
+==========================================
+📦 Moved report.txt to results/
+📦 Moved input_day_1.mp4 to inputs/
+📦 Moved input_night_1.mp4 to inputs/
+📦 Moved input_day_2.mp4 to inputs/
+📦 Moved input_night_2.mp4 to inputs/
+📦 Moved input_day_3.mp4 to inputs/
+📦 Moved input_night_3.mp4 to inputs/
+📦 Moved input_day_4.mp4 to inputs/
+📦 Moved input_night_4.mp4 to inputs/
+📦 Moved input_day_5.mp4 to inputs/
+📦 Moved input_night_5.mp4 to inputs/
+📦 Moved input_day_6.mp4 to inputs/
+📦 Moved input_night_6.mp4 to inputs/
+🛠️ Moved main.py to scripts/
+🛠️ Moved evaluate.py to scripts/
+🛠️ Moved plot_results.py to scripts/
+📊 Moved evaluation_results.csv to results/
+📊 Moved figure_captions.txt to results/
+📊 Moved size_vs_psnr.png to results/
+📊 Moved ssim_comparison.png to results/
+📊 Moved size_comparison.png to results/
+✅ All files reorganized cleanly.

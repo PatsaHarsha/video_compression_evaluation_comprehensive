@@ -1,0 +1,5 @@
+Figure 1: Size vs PSNR — illustrates trade-off between compression efficiency and reconstruction quality.
+
+Figure 2: SSIM Comparison — shows perceptual quality differences across encoders.
+
+Figure 3: Compression Comparison — compares average file sizes for each encoder.
